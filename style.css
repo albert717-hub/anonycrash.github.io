@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terminal Access - Unauthorized</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="header">
+      <h1>SYSTEM EXPLOIT TERMINAL</h1>
+      <p class="dev-tag">Developer: <span>@albertanony</span></p>
+    </div>
+
+    <div class="main-frame">
+      <div class="input-section">
+        <label>> SELECT TARGET</label>
+        <input type="text" id="target" placeholder="[+62 8xx-xxxx-xxxx]">
+        
+        <label>> CHOOSE PAYLOAD</label>
+        <select id="bug-type">
+          <option>Crash Infinity</option>
+          <option>Blank Freeze</option>
+          <option>Lag Flood</option>
+        </select>
+        
+        <button id="sendBtn">EXPLOIT NOW</button>
+      </div>
+
+      <div class="status-section">
+        <table class="status-table">
+          <thead>
+            <tr>
+              <th>LOG ID</th>
+              <th>STATUS</th>
+              <th>ENCRYPTION</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#001</td>
+              <td class="st-ready">READY</td>
+              <td>AES-256</td>
+            </tr>
+            <tr>
+              <td>#002</td>
+              <td class="st-wait">WAITING...</td>
+              <td>RSA-4096</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>
